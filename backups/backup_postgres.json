@@ -1,0 +1,1148 @@
+{
+  "metadata": {
+    "fecha_exportacion": "2025-12-03T14:58:35.121025",
+    "base_datos": "red_social_db",
+    "version": "1.0"
+  },
+  "usuarios": [
+    {
+      "id_usuario": 1,
+      "nombre": "Ana Garcia",
+      "email": "ana@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Colombia"
+    },
+    {
+      "id_usuario": 2,
+      "nombre": "Carlos Perez",
+      "email": "carlos@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Mexico"
+    },
+    {
+      "id_usuario": 3,
+      "nombre": "Beatriz Lopez",
+      "email": "bea@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Argentina"
+    },
+    {
+      "id_usuario": 4,
+      "nombre": "David Ruiz",
+      "email": "david@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Colombia"
+    },
+    {
+      "id_usuario": 5,
+      "nombre": "Elena Rodriguez",
+      "email": "elena@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "España"
+    },
+    {
+      "id_usuario": 6,
+      "nombre": "Francisco Gomez",
+      "email": "francisco@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Chile"
+    },
+    {
+      "id_usuario": 7,
+      "nombre": "Gabriela Hernandez",
+      "email": "gabriela@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Peru"
+    },
+    {
+      "id_usuario": 8,
+      "nombre": "Hector Jimenez",
+      "email": "hector@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Ecuador"
+    },
+    {
+      "id_usuario": 9,
+      "nombre": "Irene Morales",
+      "email": "irene@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Bolivia"
+    },
+    {
+      "id_usuario": 10,
+      "nombre": "Javier Castillo",
+      "email": "javier@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Uruguay"
+    },
+    {
+      "id_usuario": 11,
+      "nombre": "Karla Ortiz",
+      "email": "karla@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Paraguay"
+    },
+    {
+      "id_usuario": 12,
+      "nombre": "Luis Mendoza",
+      "email": "luis@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Venezuela"
+    },
+    {
+      "id_usuario": 13,
+      "nombre": "Maria Flores",
+      "email": "maria@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Colombia"
+    },
+    {
+      "id_usuario": 14,
+      "nombre": "Nestor Vargas",
+      "email": "nestor@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Mexico"
+    },
+    {
+      "id_usuario": 15,
+      "nombre": "Olivia Paredes",
+      "email": "olivia@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Argentina"
+    },
+    {
+      "id_usuario": 16,
+      "nombre": "Pedro Guzman",
+      "email": "pedro@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Colombia"
+    },
+    {
+      "id_usuario": 17,
+      "nombre": "Quintina Soto",
+      "email": "quintina@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Chile"
+    },
+    {
+      "id_usuario": 18,
+      "nombre": "Roberto Acuña",
+      "email": "roberto@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Peru"
+    },
+    {
+      "id_usuario": 19,
+      "nombre": "Sofia Navarro",
+      "email": "sofia@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Ecuador"
+    },
+    {
+      "id_usuario": 20,
+      "nombre": "Tomas Vidal",
+      "email": "tomas@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Bolivia"
+    },
+    {
+      "id_usuario": 21,
+      "nombre": "Ursula Ponce",
+      "email": "ursula@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Uruguay"
+    },
+    {
+      "id_usuario": 22,
+      "nombre": "Victor Rivas",
+      "email": "victor@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Paraguay"
+    },
+    {
+      "id_usuario": 23,
+      "nombre": "Wendy Salazar",
+      "email": "wendy@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Venezuela"
+    },
+    {
+      "id_usuario": 24,
+      "nombre": "Ximena Correa",
+      "email": "ximena@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Colombia"
+    },
+    {
+      "id_usuario": 28,
+      "nombre": "Paco Sanchez",
+      "email": "paco@mail.com",
+      "fecha_registro": "2025-11-27",
+      "pais": "Colombia"
+    },
+    {
+      "id_usuario": 30,
+      "nombre": "Edwin Sanchez",
+      "email": "edwin@mail.com",
+      "fecha_registro": "2025-12-03",
+      "pais": "Peru"
+    }
+  ],
+  "publicaciones": [
+    {
+      "id_publicacion": 1,
+      "texto_contenido": "Hola mundo, este es mi primer post",
+      "fecha_publicacion": "2025-11-27 14:59:08.277579",
+      "likes_contador": 0,
+      "autor_id": 1
+    },
+    {
+      "id_publicacion": 2,
+      "texto_contenido": "Me encanta el café de Colombia",
+      "fecha_publicacion": "2025-11-27 14:59:08.277579",
+      "likes_contador": 0,
+      "autor_id": 2
+    },
+    {
+      "id_publicacion": 3,
+      "texto_contenido": "Buscando recomendaciones de libros",
+      "fecha_publicacion": "2025-11-27 14:59:08.277579",
+      "likes_contador": 0,
+      "autor_id": 1
+    },
+    {
+      "id_publicacion": 4,
+      "texto_contenido": "Hola mundo, este es mi primer post",
+      "fecha_publicacion": "2025-11-27 15:15:26.075888",
+      "likes_contador": 0,
+      "autor_id": 1
+    },
+    {
+      "id_publicacion": 5,
+      "texto_contenido": "Me encanta el café de Colombia",
+      "fecha_publicacion": "2025-11-27 15:15:26.075888",
+      "likes_contador": 0,
+      "autor_id": 2
+    },
+    {
+      "id_publicacion": 6,
+      "texto_contenido": "Buscando recomendaciones de libros",
+      "fecha_publicacion": "2025-11-27 15:15:26.075888",
+      "likes_contador": 0,
+      "autor_id": 1
+    },
+    {
+      "id_publicacion": 7,
+      "texto_contenido": "Hola mundo, este es mi primer post",
+      "fecha_publicacion": "2025-11-27 15:16:44.906907",
+      "likes_contador": 0,
+      "autor_id": 1
+    },
+    {
+      "id_publicacion": 8,
+      "texto_contenido": "Me encanta el café de Colombia",
+      "fecha_publicacion": "2025-11-27 15:16:44.906907",
+      "likes_contador": 0,
+      "autor_id": 2
+    },
+    {
+      "id_publicacion": 9,
+      "texto_contenido": "Buscando recomendaciones de libros",
+      "fecha_publicacion": "2025-11-27 15:16:44.906907",
+      "likes_contador": 0,
+      "autor_id": 1
+    },
+    {
+      "id_publicacion": 10,
+      "texto_contenido": "Hola mundo, este es mi primer post",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 1
+    },
+    {
+      "id_publicacion": 11,
+      "texto_contenido": "Me encanta el café de Colombia",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 2
+    },
+    {
+      "id_publicacion": 12,
+      "texto_contenido": "Buscando recomendaciones de libros",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 3
+    },
+    {
+      "id_publicacion": 13,
+      "texto_contenido": "El fútbol argentino es el mejor del mundo",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 3
+    },
+    {
+      "id_publicacion": 14,
+      "texto_contenido": "Alguien sabe dónde comprar empanadas en Madrid?",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 5
+    },
+    {
+      "id_publicacion": 15,
+      "texto_contenido": "Acabo de terminar de leer Cien Años de Soledad, increíble!",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 4
+    },
+    {
+      "id_publicacion": 16,
+      "texto_contenido": "Recomendaciones de restaurantes en Santiago?",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 6
+    },
+    {
+      "id_publicacion": 17,
+      "texto_contenido": "Mi primer día en la universidad, nervioso pero emocionado",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 7
+    },
+    {
+      "id_publicacion": 18,
+      "texto_contenido": "El ceviche peruano es patrimonio de la humanidad",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 7
+    },
+    {
+      "id_publicacion": 19,
+      "texto_contenido": "Buscando compañeros para jugar al fútbol los domingos",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 10
+    },
+    {
+      "id_publicacion": 20,
+      "texto_contenido": "Las montañas de Bolivia son espectaculares",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 9
+    },
+    {
+      "id_publicacion": 21,
+      "texto_contenido": "Consejos para aprender a programar desde cero?",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 12
+    },
+    {
+      "id_publicacion": 22,
+      "texto_contenido": "Hoy probé arepas por primera vez, deliciosas!",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 13
+    },
+    {
+      "id_publicacion": 23,
+      "texto_contenido": "Alguien más viendo la serie nueva de Netflix?",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 14
+    },
+    {
+      "id_publicacion": 24,
+      "texto_contenido": "El tango es música del alma",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 15
+    },
+    {
+      "id_publicacion": 25,
+      "texto_contenido": "Fotos del atardecer en Cartagena, hermoso!",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 16
+    },
+    {
+      "id_publicacion": 26,
+      "texto_contenido": "Recién llegué a Perú, todo es increíble aquí",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 18
+    },
+    {
+      "id_publicacion": 27,
+      "texto_contenido": "Buscando grupo de estudio para matemáticas",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 19
+    },
+    {
+      "id_publicacion": 28,
+      "texto_contenido": "El mate es la mejor bebida del mundo",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 20
+    },
+    {
+      "id_publicacion": 29,
+      "texto_contenido": "Consejos para viajar con poco presupuesto?",
+      "fecha_publicacion": "2025-11-27 16:29:20.612032",
+      "likes_contador": 0,
+      "autor_id": 22
+    },
+    {
+      "id_publicacion": 30,
+      "texto_contenido": "Post de prueba",
+      "fecha_publicacion": "2025-11-27 16:29:33.302032",
+      "likes_contador": 0,
+      "autor_id": 8
+    },
+    {
+      "id_publicacion": 31,
+      "texto_contenido": "pepe",
+      "fecha_publicacion": "2025-12-03 13:37:04.048502",
+      "likes_contador": 0,
+      "autor_id": 30
+    }
+  ],
+  "comentarios": [],
+  "amistades": [
+    {
+      "id_amistad": 1,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 2
+    },
+    {
+      "id_amistad": 2,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 2,
+      "usuario_receptor_id": 3
+    },
+    {
+      "id_amistad": 3,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 3,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 4,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 3
+    },
+    {
+      "id_amistad": 5,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 6,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 2,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 7,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 6
+    },
+    {
+      "id_amistad": 8,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 7
+    },
+    {
+      "id_amistad": 9,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 6,
+      "usuario_receptor_id": 8
+    },
+    {
+      "id_amistad": 10,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 7,
+      "usuario_receptor_id": 9
+    },
+    {
+      "id_amistad": 11,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 8,
+      "usuario_receptor_id": 10
+    },
+    {
+      "id_amistad": 12,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 9,
+      "usuario_receptor_id": 11
+    },
+    {
+      "id_amistad": 13,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 10,
+      "usuario_receptor_id": 12
+    },
+    {
+      "id_amistad": 14,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 11,
+      "usuario_receptor_id": 13
+    },
+    {
+      "id_amistad": 15,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 12,
+      "usuario_receptor_id": 14
+    },
+    {
+      "id_amistad": 16,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 13,
+      "usuario_receptor_id": 15
+    },
+    {
+      "id_amistad": 17,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 14,
+      "usuario_receptor_id": 16
+    },
+    {
+      "id_amistad": 18,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 15,
+      "usuario_receptor_id": 17
+    },
+    {
+      "id_amistad": 19,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 16,
+      "usuario_receptor_id": 18
+    },
+    {
+      "id_amistad": 20,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 17,
+      "usuario_receptor_id": 19
+    },
+    {
+      "id_amistad": 21,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 18,
+      "usuario_receptor_id": 20
+    },
+    {
+      "id_amistad": 22,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 19,
+      "usuario_receptor_id": 21
+    },
+    {
+      "id_amistad": 23,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 20,
+      "usuario_receptor_id": 22
+    },
+    {
+      "id_amistad": 24,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 21,
+      "usuario_receptor_id": 23
+    },
+    {
+      "id_amistad": 25,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 22,
+      "usuario_receptor_id": 24
+    },
+    {
+      "id_amistad": 26,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 10
+    },
+    {
+      "id_amistad": 27,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 10
+    },
+    {
+      "id_amistad": 28,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 2
+    },
+    {
+      "id_amistad": 29,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 2,
+      "usuario_receptor_id": 3
+    },
+    {
+      "id_amistad": 30,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 3,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 31,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 3
+    },
+    {
+      "id_amistad": 32,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 33,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 2,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 34,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 6
+    },
+    {
+      "id_amistad": 35,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 7
+    },
+    {
+      "id_amistad": 36,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 6,
+      "usuario_receptor_id": 8
+    },
+    {
+      "id_amistad": 37,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 7,
+      "usuario_receptor_id": 9
+    },
+    {
+      "id_amistad": 38,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 8,
+      "usuario_receptor_id": 10
+    },
+    {
+      "id_amistad": 39,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 9,
+      "usuario_receptor_id": 11
+    },
+    {
+      "id_amistad": 40,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 10,
+      "usuario_receptor_id": 12
+    },
+    {
+      "id_amistad": 41,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 11,
+      "usuario_receptor_id": 13
+    },
+    {
+      "id_amistad": 42,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 12,
+      "usuario_receptor_id": 14
+    },
+    {
+      "id_amistad": 43,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 13,
+      "usuario_receptor_id": 15
+    },
+    {
+      "id_amistad": 44,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 14,
+      "usuario_receptor_id": 16
+    },
+    {
+      "id_amistad": 45,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 15,
+      "usuario_receptor_id": 17
+    },
+    {
+      "id_amistad": 46,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 16,
+      "usuario_receptor_id": 18
+    },
+    {
+      "id_amistad": 47,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 17,
+      "usuario_receptor_id": 19
+    },
+    {
+      "id_amistad": 48,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 18,
+      "usuario_receptor_id": 20
+    },
+    {
+      "id_amistad": 49,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 19,
+      "usuario_receptor_id": 21
+    },
+    {
+      "id_amistad": 50,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 20,
+      "usuario_receptor_id": 22
+    },
+    {
+      "id_amistad": 51,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 21,
+      "usuario_receptor_id": 23
+    },
+    {
+      "id_amistad": 52,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 22,
+      "usuario_receptor_id": 24
+    },
+    {
+      "id_amistad": 53,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 2
+    },
+    {
+      "id_amistad": 54,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 2,
+      "usuario_receptor_id": 3
+    },
+    {
+      "id_amistad": 55,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 3,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 56,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 3
+    },
+    {
+      "id_amistad": 57,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 58,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 2,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 59,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 6
+    },
+    {
+      "id_amistad": 60,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 7
+    },
+    {
+      "id_amistad": 61,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 6,
+      "usuario_receptor_id": 8
+    },
+    {
+      "id_amistad": 62,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 7,
+      "usuario_receptor_id": 9
+    },
+    {
+      "id_amistad": 63,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 8,
+      "usuario_receptor_id": 10
+    },
+    {
+      "id_amistad": 64,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 9,
+      "usuario_receptor_id": 11
+    },
+    {
+      "id_amistad": 65,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 10,
+      "usuario_receptor_id": 12
+    },
+    {
+      "id_amistad": 66,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 11,
+      "usuario_receptor_id": 13
+    },
+    {
+      "id_amistad": 67,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 12,
+      "usuario_receptor_id": 14
+    },
+    {
+      "id_amistad": 68,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 13,
+      "usuario_receptor_id": 15
+    },
+    {
+      "id_amistad": 69,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 14,
+      "usuario_receptor_id": 16
+    },
+    {
+      "id_amistad": 70,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 15,
+      "usuario_receptor_id": 17
+    },
+    {
+      "id_amistad": 71,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 16,
+      "usuario_receptor_id": 18
+    },
+    {
+      "id_amistad": 72,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 17,
+      "usuario_receptor_id": 19
+    },
+    {
+      "id_amistad": 73,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 18,
+      "usuario_receptor_id": 20
+    },
+    {
+      "id_amistad": 74,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 19,
+      "usuario_receptor_id": 21
+    },
+    {
+      "id_amistad": 75,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 20,
+      "usuario_receptor_id": 22
+    },
+    {
+      "id_amistad": 76,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 21,
+      "usuario_receptor_id": 23
+    },
+    {
+      "id_amistad": 77,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 22,
+      "usuario_receptor_id": 24
+    },
+    {
+      "id_amistad": 78,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 28
+    },
+    {
+      "id_amistad": 79,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 16,
+      "usuario_receptor_id": 20
+    },
+    {
+      "id_amistad": 80,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 2
+    },
+    {
+      "id_amistad": 81,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 2,
+      "usuario_receptor_id": 3
+    },
+    {
+      "id_amistad": 82,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 3,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 83,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 3
+    },
+    {
+      "id_amistad": 84,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 1,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 85,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 2,
+      "usuario_receptor_id": 4
+    },
+    {
+      "id_amistad": 86,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 6
+    },
+    {
+      "id_amistad": 87,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 5,
+      "usuario_receptor_id": 7
+    },
+    {
+      "id_amistad": 88,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 6,
+      "usuario_receptor_id": 8
+    },
+    {
+      "id_amistad": 89,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 7,
+      "usuario_receptor_id": 9
+    },
+    {
+      "id_amistad": 90,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 8,
+      "usuario_receptor_id": 10
+    },
+    {
+      "id_amistad": 91,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 9,
+      "usuario_receptor_id": 11
+    },
+    {
+      "id_amistad": 92,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 10,
+      "usuario_receptor_id": 12
+    },
+    {
+      "id_amistad": 93,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 11,
+      "usuario_receptor_id": 13
+    },
+    {
+      "id_amistad": 94,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 12,
+      "usuario_receptor_id": 14
+    },
+    {
+      "id_amistad": 95,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 13,
+      "usuario_receptor_id": 15
+    },
+    {
+      "id_amistad": 96,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 14,
+      "usuario_receptor_id": 16
+    },
+    {
+      "id_amistad": 97,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 15,
+      "usuario_receptor_id": 17
+    },
+    {
+      "id_amistad": 98,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 16,
+      "usuario_receptor_id": 18
+    },
+    {
+      "id_amistad": 99,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 17,
+      "usuario_receptor_id": 19
+    },
+    {
+      "id_amistad": 100,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 18,
+      "usuario_receptor_id": 20
+    },
+    {
+      "id_amistad": 101,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 19,
+      "usuario_receptor_id": 21
+    },
+    {
+      "id_amistad": 102,
+      "fecha_amistad": "2025-11-27",
+      "estado": "PENDIENTE",
+      "usuario_solicitante_id": 20,
+      "usuario_receptor_id": 22
+    },
+    {
+      "id_amistad": 103,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 21,
+      "usuario_receptor_id": 23
+    },
+    {
+      "id_amistad": 104,
+      "fecha_amistad": "2025-11-27",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 22,
+      "usuario_receptor_id": 24
+    },
+    {
+      "id_amistad": 105,
+      "fecha_amistad": "2025-12-03",
+      "estado": "ACEPTADA",
+      "usuario_solicitante_id": 30,
+      "usuario_receptor_id": 24
+    }
+  ]
+}

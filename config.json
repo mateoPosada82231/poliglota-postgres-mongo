@@ -1,0 +1,23 @@
+{
+    "postgres": {
+        "dbname": "red_social_db",
+        "user": "postgres",
+        "password": "admin",
+        "host": "localhost"
+    },
+    "neo4j": {
+        "uri": "bolt://localhost:7687",
+        "user": "neo4j",
+        "password": "test12345",
+        "limpiar_on_start": false
+    },
+    "migracion": {
+        "generar_reporte": true,
+        "exportar_backup": true,
+        "validar_integridad": true,
+        "log_detallado": true,
+        "archivo_reporte": "reportes/migration_report.json",
+        "archivo_backup": "backups/backup_postgres.json",
+        "archivo_log": "logs/migration_log.json"
+    }
+}

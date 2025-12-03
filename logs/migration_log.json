@@ -1,0 +1,78 @@
+{
+  "fecha": "2025-12-03T14:58:35.840644",
+  "eventos": [
+    {
+      "timestamp": "2025-12-03T14:58:35.121025",
+      "tipo": "info",
+      "mensaje": "=== INICIANDO MIGRACIÓN POLÍGLOTA ==="
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.121025",
+      "tipo": "info",
+      "mensaje": "Iniciando exportación de backup a JSON"
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.129251",
+      "tipo": "success",
+      "mensaje": "Backup exportado exitosamente a backups/backup_postgres.json",
+      "detalles": {
+        "usuarios": 26,
+        "publicaciones": 31,
+        "comentarios": 0,
+        "amistades": 105
+      }
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.129251",
+      "tipo": "info",
+      "mensaje": "Migrando datos a Neo4j"
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.315444",
+      "tipo": "success",
+      "mensaje": "Migrados 26 usuarios"
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.426974",
+      "tipo": "success",
+      "mensaje": "Migradas 31 publicaciones"
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.712305",
+      "tipo": "success",
+      "mensaje": "Migradas 87 amistades"
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.814523",
+      "tipo": "success",
+      "mensaje": "Migradas 31 relaciones PUBLICO"
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.814523",
+      "tipo": "info",
+      "mensaje": "Generando reporte de migración"
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.814523",
+      "tipo": "info",
+      "mensaje": "Validando integridad en Neo4j"
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.838633",
+      "tipo": "success",
+      "mensaje": "Validación completada",
+      "detalles": {
+        "total_personas": 26,
+        "total_posts": 31,
+        "total_amistades": 24,
+        "total_publico": 31,
+        "personas_sin_amigos": 0
+      }
+    },
+    {
+      "timestamp": "2025-12-03T14:58:35.839646",
+      "tipo": "success",
+      "mensaje": "Reporte generado exitosamente en reportes/migration_report.json"
+    }
+  ]
+}
